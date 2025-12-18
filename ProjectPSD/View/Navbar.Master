@@ -1,0 +1,50 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Navbar.master.cs" Inherits="ProjectPSD.View.Navbar" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title></title>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div>
+            <div ID="adminNav" runat="server" style="display: none;">
+                <asp:TextBox ID="AdminSearchBarTextBox" runat="server"></asp:TextBox>
+                <asp:Button ID="AdminSearchBarButton" runat="server" Text="Search" OnClick="SearchBarAdminButton_Click"/>
+                <ul>
+                    <li><a href="Home.aspx">Home</a></li>
+                    <li><a href="ManageCard.aspx">Manage Card</a></li>
+                    <li><a href="Profile.aspx">Profile</a></li>
+                    <li><a href="TransactionHistory.aspx">Transaction History</a></li>
+                    <li><a href="TransactionReport.aspx">Transaction Report</a></li>
+                    <li><a href="HandleTransaction.aspx">Order Queue</a></li>
+                    <li>
+                        <asp:LinkButton ID="AdminLogoutButton" runat="server" OnClick="LogoutButton_Click">Logout</asp:LinkButton>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Customer Navigation Bar -->
+            <div ID="customerNav" runat="server" style="display: none;">
+                <asp:TextBox ID="CustomerSearchBarTextBox" runat="server"></asp:TextBox>
+                <asp:Button ID="CustomerSearchBarButton" runat="server" Text="Search" OnClick="CustomerSearchBarButton_Click"/>
+                <ul>
+                    <li><a href="Home.aspx">Home</a></li>
+                    <li><a href="OrderCard.aspx">Order Card</a></li>
+                    <li><a href="Profile.aspx">Profile</a></li>
+                    <li><a href="TransactionHistory.aspx">Transaction History</a></li>
+                    <li><a href="Cart.aspx">Cart</a></li>
+                    <li>
+                        <asp:LinkButton ID="CustomerLogoutButton" runat="server" OnClick="LogoutButton_Click">Logout</asp:LinkButton>
+                    </li>
+                </ul>
+            </div>
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            </asp:ContentPlaceHolder>
+        </div>
+    </form>
+</body>
+</html>
