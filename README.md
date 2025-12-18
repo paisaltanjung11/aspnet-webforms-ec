@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>🃏 LOrdCardShop</h1>
+  <h1>🃏 E-Commerce Shop</h1>
   <p><b>E-Commerce Card Shop Application</b></p>
   
   ![.NET](https://img.shields.io/badge/.NET-4.7.2-512BD4?logo=dotnet&logoColor=white)
